@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-left">
+            <img src="images/logo.jpg" alt="GCET Logo">
+            <div class="header-titles">
+                <h1>Govt. College of Engineering and Technology, Jammu</h1>
+                <p>(Autonomous College)</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+            <a href="studentlogin.html" class="login-btn">Student Login</a>
+        </div>
+    </div>
+
+    <div class="nav">
+        <button type="button" id="menuToggleBtn" class="menu-toggle">☰ Menu</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="students.html">Students</a>
+            <a href="gallery.html" class="active-link">Gallery</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 style="color: #1a4d8c; text-align: center; margin-bottom: 10px;">Photo Gallery</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 25px;">Click on any photo to view it larger.</p>
+        
+        <div class="gallery-grid">
+            <img src="https://gcetj.ac.in/photos/college-building/adm.jpg" alt="GCET Jammu Administration Block">
+            <img src="https://gcetj.ac.in/photos/college-building/1.JPG" alt="GCET Jammu Main Campus Building">
+            <img src="images/college2.jpg" alt="Campus View">
+            <img src="images/colllege1.jpg" alt="Academic Block">
+            <img src="images/colllege1.jpg" alt="Engineering Labs">
+            <img src="images/colllege1.jpg" alt="College Auditorium">
+        </div>
+    </div>
+
+    <!-- Lightbox Modal for Viewing Larger Images -->
+    <div id="galleryLightbox" class="lightbox">
+        <img id="lightboxImg" src="" alt="Enlarged View">
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+        <button type="button" id="closeLightboxBtn" class="lightbox-close">Close</button>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
+        <p><b>Submitted by: Nimit Sharma</b></p>
+    </div>
+
+    <button type="button" id="backToTop">↑ Top</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
