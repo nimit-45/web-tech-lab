@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-left">
+            <img src="images/logo.jpg" alt="GCET Logo">
+            <div class="header-titles">
+                <h1>Govt. College of Engineering and Technology, Jammu</h1>
+                <p>(Autonomous College)</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+            <a href="register.html" class="theme-btn" style="text-decoration: none;">Register</a>
+            <a href="studentlogin.html" class="login-btn">Student Login</a>
+        </div>
+    </div>
+
+    <div class="nav">
+        <button type="button" id="menuToggleBtn" class="menu-toggle">☰ Menu</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="students.html" class="active-link">Students</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="container" style="display: flex; gap: 30px; flex-wrap: wrap;">
+        <div class="card-box" style="width: 250px; background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ccc;">
+            <h3 style="color: #1a4d8c; margin-top: 0;">Student Corner</h3>
+            <ul style="list-style: none; padding: 0; line-height: 2.5;">
+                <li><a href="#" class="corner-link" data-section="clubs" style="text-decoration: none; color: #1a4d8c; font-weight: bold;">Clubs & Societies</a></li>
+                <li><a href="#" class="corner-link" data-section="events" style="text-decoration: none; color: #1a4d8c; font-weight: bold;">Events</a></li>
+                <li><a href="#" class="corner-link" data-section="achievements" style="text-decoration: none; color: #1a4d8c; font-weight: bold;">Achievements</a></li>
+                <li><a href="#" class="corner-link" data-section="notice" style="text-decoration: none; color: #1a4d8c; font-weight: bold;">Student Notice</a></li>
+            </ul>
+        </div>
+
+        <div style="flex: 1; min-width: 280px; text-align: center;">
+            <img src="images/INDUCTION PROG 4.jpeg" alt="Student Gathering" style="width: 100%; height: 300px; object-fit: cover; background: #eee; border-radius: 8px;">
+            <h2 style="color: #1a4d8c; margin-top: 20px;">“Learn Together, Grow Together”</h2>
+            <div id="studentCornerInfo" class="extra-info-box" style="text-align: left;"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
+        <p><b>Submitted by: Nimit Sharma</b></p>
+    </div>
+
+    <button type="button" id="backToTop">↑ Top</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

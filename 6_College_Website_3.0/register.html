@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-left">
+            <img src="images/logo.jpg" alt="GCET Logo">
+            <div class="header-titles">
+                <h1>Govt. College of Engineering and Technology, Jammu</h1>
+                <p>(Autonomous College)</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+            <a href="register.html" class="theme-btn" style="text-decoration: none;">Register</a>
+            <a href="studentlogin.html" class="login-btn">Student Login</a>
+        </div>
+    </div>
+
+    <div class="nav">
+        <button type="button" id="menuToggleBtn" class="menu-toggle">☰ Menu</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="students.html">Students</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="auth-card" style="max-width: 520px;">
+            <h2 style="color: #1a4d8c; text-align: center; margin-top: 0;">Student Registration</h2>
+            <p style="text-align: center; font-size: 14px; color: #666; margin-bottom: 20px;">
+                Create your student portal account (saved in localStorage for classroom demo).
+            </p>
+
+            <form id="registerForm" novalidate>
+                <div class="form-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" maxlength="50" placeholder="Enter your full name">
+                    <span id="regNameCount" class="char-counter">0 / 50 characters</span>
+                    <span id="errRegName" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regRoll">Roll Number</label>
+                    <input type="text" id="regRoll" placeholder="e.g. 22CSE105">
+                    <span id="errRegRoll" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail">Email Address</label>
+                    <input type="email" id="regEmail" placeholder="student@gcetjammu.ac.in">
+                    <span id="errRegEmail" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regMobile">Mobile Number</label>
+                    <input type="text" id="regMobile" maxlength="10" placeholder="10-digit mobile number">
+                    <span id="errRegMobile" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regBranch">Branch</label>
+                    <select id="regBranch">
+                        <option value="">-- Select Branch --</option>
+                        <option value="Computer Science & Engineering">Computer Science & Engineering</option>
+                        <option value="Civil Engineering">Civil Engineering</option>
+                        <option value="Electronics & Comm. Engineering">Electronics & Comm. Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="regSemester">Semester</label>
+                    <select id="regSemester">
+                        <option value="">-- Select Semester --</option>
+                        <option value="1st">1st Semester</option>
+                        <option value="2nd">2nd Semester</option>
+                        <option value="3rd">3rd Semester</option>
+                        <option value="4th">4th Semester</option>
+                        <option value="5th">5th Semester</option>
+                        <option value="6th">6th Semester</option>
+                        <option value="7th">7th Semester</option>
+                        <option value="8th">8th Semester</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <input type="radio" name="regGender" value="Male"> Male &nbsp;&nbsp;
+                    <input type="radio" name="regGender" value="Female"> Female &nbsp;&nbsp;
+                    <input type="radio" name="regGender" value="Other"> Other
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="regPassword" placeholder="Minimum 5 characters">
+                        <button type="button" id="toggleRegPass" class="toggle-pass-btn">Show</button>
+                    </div>
+                    <span id="regPasswordStrength" class="strength-text"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regConfirmPassword">Confirm Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="regConfirmPassword" placeholder="Re-enter password">
+                        <button type="button" id="toggleRegConfirm" class="toggle-pass-btn">Show</button>
+                    </div>
+                    <span id="errRegConfirm" class="field-error"></span>
+                </div>
+
+                <button type="button" id="registerBtn" class="login-btn" style="width: 100%; border: none; padding: 12px;">
+                    Register Account
+                </button>
+            </form>
+
+            <div id="regFormError" class="msg-error"></div>
+            <div id="regFormSuccess" class="msg-success"></div>
+
+            <p style="text-align: center; margin-top: 18px; font-size: 14px;">
+                Already have an account? <a href="studentlogin.html" style="color: #1a4d8c; font-weight: bold;">Login here</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
+        <p><b>Submitted by: Nimit Sharma</b></p>
+    </div>
+
+    <button type="button" id="backToTop">↑ Top</button>
+
+    <script src="js/script.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>
