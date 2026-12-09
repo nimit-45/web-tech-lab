@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header" style="background-color: #c01919">
+      <h2 style="margin: 0">GCET Jammu Student Portal</h2>
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+        <div style="text-align: right">
+          <b id="headerStudentName">Student: --</b><br />
+          <span id="headerStudentRoll" style="font-size: 14px">Roll No: --</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-layout">
+      <div class="sidebar">
+        <a href="student-portal.html">Dashboard</a>
+        <a href="profile.html" class="active-side">My Profile</a>
+        <a href="change-password.html">Change Password</a>
+        <a href="student-portal.html#marksCalculatorSection">Marks Calculator</a>
+        <a href="index.html">Back to College Home</a>
+        <a href="#" id="logoutBtn" style="color: #ff9999">Logout</a>
+      </div>
+
+      <div class="main-dash">
+        <h2>My Profile</h2>
+
+        <div class="portal-card" style="max-width: 650px;">
+          <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px; margin-top: 0;">
+            Student Details
+          </h3>
+          <p><b>Full Name:</b> <span id="profName">--</span></p>
+          <p><b>Roll Number:</b> <span id="profRoll">--</span></p>
+          <p><b>Email Address:</b> <span id="profEmail">--</span></p>
+          <p><b>Mobile Number:</b> <span id="profMobile">--</span></p>
+          <p><b>Branch:</b> <span id="profBranch">--</span></p>
+          <p><b>Semester:</b> <span id="profSemester">--</span></p>
+          <p><b>Gender:</b> <span id="profGender">--</span></p>
+
+          <button type="button" id="editProfileBtn" class="info-btn" style="margin-top: 10px;">
+            Edit Profile
+          </button>
+
+          <div id="profileSuccess" class="msg-success"></div>
+        </div>
+
+        <div id="editProfileBox" class="portal-card" style="max-width: 650px; margin-top: 25px; display: none;">
+          <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px; margin-top: 0;">
+            Update Profile Details
+          </h3>
+
+          <div class="form-group">
+            <label for="editName">Full Name</label>
+            <input type="text" id="editName" maxlength="50">
+            <span id="editNameCount" class="char-counter">0 / 50 characters</span>
+          </div>
+
+          <div class="form-group">
+            <label for="editEmail">Email Address</label>
+            <input type="email" id="editEmail">
+          </div>
+
+          <div class="form-group">
+            <label for="editMobile">Mobile Number</label>
+            <input type="text" id="editMobile" maxlength="10" placeholder="10-digit mobile number">
+          </div>
+
+          <div style="display: flex; gap: 10px; margin-top: 15px;">
+            <button type="button" id="saveProfileBtn" class="login-btn" style="border: none;">Save Changes</button>
+            <button type="button" id="cancelEditBtn" class="secondary-btn">Cancel</button>
+          </div>
+
+          <div id="profileError" class="msg-error"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/profile.js"></script>
+  </body>
+</html>

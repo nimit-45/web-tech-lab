@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <div class="header-left">
+            <img src="images/logo.jpg" alt="GCET Logo">
+            <div class="header-titles">
+                <h1>Govt. College of Engineering and Technology, Jammu</h1>
+                <p>(Autonomous College)</p>
+            </div>
+        </div>
+        <div class="header-actions">
+            <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+            <a href="register.html" class="theme-btn" style="text-decoration: none;">Register</a>
+            <a href="studentlogin.html" class="login-btn">Student Login</a>
+        </div>
+    </div>
+
+    <div class="nav">
+        <button type="button" id="menuToggleBtn" class="menu-toggle">☰ Menu</button>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active-link">About</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="students.html">Students</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="admission.html">Admission</a>
+            <a href="admin_admissions.php">Admin Admissions</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2 style="color: #1a4d8c; text-align: center;">About Our College</h2>
+        
+        <div style="display: flex; gap: 20px; align-items: center; margin-top: 20px; flex-wrap: wrap;">
+            <img src="https://gcetj.ac.in/photos/college-building/1.JPG" alt="Campus Building" style="width: 400px; max-width: 100%; border-radius: 8px;">
+            <div style="flex: 1; min-width: 260px;">
+                <p>Govt. College of Engineering and Technology, Jammu is one of the premier technical institutions in the region. It aims to provide quality education, foster innovation and research, and develop skilled professionals for a better tomorrow.</p>
+                <h3 style="color: #1a4d8c;">Our Vision</h3>
+                <p>To be a center of excellence in technical education.</p>
+                <h3 style="color: #1a4d8c;">Our Mission</h3>
+                <p>To nurture young minds through quality education, research and innovation.</p>
+                <button type="button" id="toggleInfoBtn" class="info-btn" style="margin-top: 10px;">Show More College Info</button>
+            </div>
+        </div>
+
+        <div id="extraInfoBox" class="extra-info-box">
+            <h3 style="margin-top: 0; color: #1a4d8c;">Campus Facilities</h3>
+            <p>Located at Chak Bhalwal, Jammu, the campus includes dedicated academic blocks for all engineering departments, seminar halls, computer centers, sports grounds, and student clubs.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 GCET Jammu. All Rights Reserved.</p>
+        <p><b>Submitted by: Nimit Sharma</b></p>
+    </div>
+
+    <button type="button" id="backToTop">↑ Top</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

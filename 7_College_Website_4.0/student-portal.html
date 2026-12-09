@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header" style="background-color: #c01919">
+      <h2 style="margin: 0">GCET Jammu Student Portal</h2>
+      <div class="header-actions">
+        <button type="button" id="themeToggleBtn" class="theme-btn">Dark Mode</button>
+        <div style="text-align: right">
+          <b id="headerStudentName">Student: --</b><br />
+          <span id="headerStudentRoll" style="font-size: 14px">Roll No: --</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-layout">
+      <div class="sidebar">
+        <a href="student-portal.html" class="active-side">Dashboard</a>
+        <a href="profile.html">My Profile</a>
+        <a href="change-password.html">Change Password</a>
+        <a href="student-portal.html#marksCalculatorSection">Marks Calculator</a>
+        <a href="index.html">Back to College Home</a>
+        <a href="#" id="logoutBtn" style="color: #ff9999">Logout</a>
+      </div>
+
+      <div class="main-dash">
+        <div id="welcomeBanner" class="welcome-banner">
+          <span id="welcomeBannerText"></span>
+          <button type="button" id="dismissWelcomeBtn" class="secondary-btn" style="padding: 4px 10px; font-size: 12px;">Dismiss</button>
+        </div>
+
+        <h2 id="welcomeHeading">Welcome!</h2>
+
+        <div class="stat-row">
+          <div class="stat-box">
+            <h3 id="statCourses" style="margin: 0; color: #900000; font-size: 28px">--</h3>
+            <p>Courses</p>
+          </div>
+          <div class="stat-box">
+            <h3 id="statAvgMarks" style="margin: 0; color: #900000; font-size: 28px">--</h3>
+            <p>Average Marks</p>
+          </div>
+          <div class="stat-box">
+            <h3 id="statSgpa" style="margin: 0; color: #900000; font-size: 28px">--</h3>
+            <p>SGPA</p>
+          </div>
+          <div class="stat-box">
+            <h3 id="statAttendance" style="margin: 0; color: #900000; font-size: 28px">--</h3>
+            <p>Attendance</p>
+          </div>
+        </div>
+
+        <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 30px;">
+          <div id="personalInfoSection" class="portal-card">
+            <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px">Personal Info</h3>
+            <p><b>Name:</b> <span id="infoName">--</span></p>
+            <p><b>Roll Number:</b> <span id="infoRoll">--</span></p>
+            <p><b>Branch:</b> <span id="infoBranch">--</span></p>
+            <p><b>Semester:</b> <span id="infoSemester">--</span></p>
+            <p><b>Email:</b> <span id="infoEmail">--</span></p>
+            <p><b>Mobile:</b> <span id="infoMobile">--</span></p>
+            <a href="profile.html" class="info-btn" style="display: inline-block; margin-top: 8px; text-decoration: none; font-size: 14px;">Manage / Edit Profile</a>
+          </div>
+
+          <div id="noticesSection" class="portal-card">
+            <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px">Recent Notices</h3>
+            <ul style="padding-left: 20px; line-height: 1.8">
+              <li>Mid Term Exam Schedule (10 Oct 2026)</li>
+              <li>Project Submission Guidelines</li>
+              <li>Diwali Holiday Notice</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Student Marks Calculator -->
+        <div id="marksCalculatorSection" class="portal-card">
+          <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px; margin-top: 0;">
+            Student Marks Calculator
+          </h3>
+          <p style="font-size: 14px; color: #555;">Enter marks for 5 subjects (0 to 100) to calculate Total, Percentage, and Grade:</p>
+
+          <div class="calc-grid">
+            <div>
+              <label for="sub1">Web Technology</label>
+              <input type="number" id="sub1" class="mark-input" min="0" max="100" placeholder="0 - 100" />
+            </div>
+            <div>
+              <label for="sub2">Data Structures</label>
+              <input type="number" id="sub2" class="mark-input" min="0" max="100" placeholder="0 - 100" />
+            </div>
+            <div>
+              <label for="sub3">Mathematics</label>
+              <input type="number" id="sub3" class="mark-input" min="0" max="100" placeholder="0 - 100" />
+            </div>
+            <div>
+              <label for="sub4">Digital Electronics</label>
+              <input type="number" id="sub4" class="mark-input" min="0" max="100" placeholder="0 - 100" />
+            </div>
+            <div>
+              <label for="sub5">Computer Organization</label>
+              <input type="number" id="sub5" class="mark-input" min="0" max="100" placeholder="0 - 100" />
+            </div>
+          </div>
+
+          <div style="margin-top: 20px; display: flex; gap: 10px;">
+            <button type="button" id="calcBtn" class="info-btn">Calculate Result</button>
+            <button type="button" id="calcResetBtn" class="secondary-btn">Clear Marks</button>
+          </div>
+
+          <div id="calcError" class="msg-error"></div>
+          <div id="calcResult" class="msg-success"></div>
+        </div>
+
+        <!-- Storage Info Card -->
+        <div id="storageInfoSection" class="portal-card" style="margin-top: 30px;">
+          <h3 style="border-bottom: 2px solid #f2f2f2; padding-bottom: 10px; margin-top: 0;">
+            Storage Info (sessionStorage vs localStorage)
+          </h3>
+          <p id="storageStatus" style="font-size: 14px; line-height: 1.7; margin: 0;"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/portal.js"></script>
+    <script src="js/calculator.js"></script>
+  </body>
+</html>
